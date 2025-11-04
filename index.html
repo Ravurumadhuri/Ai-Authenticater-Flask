@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Flask Auth Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Flask Auth Demo</h1>
+
+  <section id="register">
+    <h2>Register</h2>
+    <input id="reg-username" placeholder="username" />
+    <input id="reg-email" placeholder="email" />
+    <input id="reg-password" placeholder="password" type="password" />
+    <button id="btn-register">Register</button>
+    <div id="reg-result"></div>
+  </section>
+
+  <section id="login">
+    <h2>Login</h2>
+    <input id="login-email" placeholder="email" />
+    <input id="login-password" placeholder="password" type="password" />
+    <button id="btn-login">Login</button>
+    <div id="login-result"></div>
+  </section>
+
+  <section id="profile">
+    <h2>Profile</h2>
+    <button id="btn-profile">Get Profile</button>
+    <button id="btn-logout">Logout</button>
+    <button id="btn-delete">Delete Account</button>
+    <pre id="profile-result"></pre>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

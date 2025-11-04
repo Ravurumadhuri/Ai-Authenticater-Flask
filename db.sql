@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS flask_auth;
+USE flask_auth;
+
+CREATE TABLE IF NOT EXISTS users1 (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  username VARCHAR(100),
+  email VARCHAR(100) UNIQUE,
+  password VARCHAR(255)
+);
+SELECT * FROM users;
